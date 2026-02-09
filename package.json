@@ -4,3 +4,6 @@
     "tailwindcss": "^4.1.18"
   }
 }
+"scripts": {
+  "build": "npx tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+}
